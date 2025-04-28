@@ -1,6 +1,4 @@
 # PRD for AltIQ Commodities Trading Dashboard
-**Version History**  
-- v1.0 – April 28, 2025 – Initial Draft
 
 ---
 
