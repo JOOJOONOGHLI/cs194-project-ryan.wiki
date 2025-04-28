@@ -5,9 +5,23 @@
 ---
 
 # Related Documents/Links
-- [AltIQ GitHub Repo](link_here)
-- [Research Summary on Financial RL and Lead-Lag Strategies](link_here)
-- [Milestone 2 Dashboard Demo](link_here)
+- Github Link:  https://github.com/JOOJOONOGHLI/cs194-project-ryan 
+- Literature Review and Current State of Research: https://github.com/JOOJOONOGHLI/cs194-project-ryan/blob/main/Literature_review_CS194.pdf 
+# Messaging Activation Matrix
+
+|                     | Website | Press Release | Sales Deck | Product Sheet | Social Post | Online Banner |
+|:--------------------|:-------:|:-------------:|:----------:|:-------------:|:-----------:|:-------------:|
+| Mission/Vision       |   ✔️    |       ✔️      |     ✔️      |      ✔️       |     ✔️      |               |
+| Feature/Benefit #1 (Real-time Mean Reversion Signals) |   ✔️    |               |     ✔️      |      ✔️       |     ✔️      |      ✔️       |
+| Feature/Benefit #2 (Lifecycle Risk Prediction) |   ✔️    |       ✔️      |     ✔️      |      ✔️       |             |      ✔️       |
+| Feature/Benefit #3 (Lead-Lag Momentum Analysis) |   ✔️    |               |     ✔️      |      ✔️       |     ✔️      |               |
+| Technology (ML-based Classification, Real-Time Data Processing) |   ✔️    |               |     ✔️      |             |             |               |
+| Applications (Industrial Commodities, Refined products) |   ✔️    |       ✔️      |     ✔️      |             |             |               |
+| Product Specs (Signal Latency, Model Accuracy) |   ✔️    |               |     ✔️      |      ✔️       |             |               |
+| Case Studies / Example Trades (Optional for launch) |          |       ✔️      |     ✔️      |             |             |               |
+| Testimonials / Early User Feedback (Optional) |          |               |     ✔️      |             |     ✔️      |               |
+| About Us (Team background, motivation) |   ✔️    |       ✔️      |     ✔️      |             |             |               |
+
 
 ---
 
@@ -23,7 +37,7 @@ AltIQ is building a modular, intelligent commodities trading dashboard that empo
 
 # Problem and/or Opportunity
 **Problem:**  
-Current tools for trading alternative commodities (e.g., semiconductor chips, industrial metals) lack intelligent diagnostics — traders must manually synthesize pricing data, lifecycle risk, and external sentiment. This is slow, error-prone, and leaves alpha on the table.
+Current tools for trading alternative commodities (e.g. industrial metals) lack intelligent diagnostics — traders must manually synthesize pricing data, lifecycle risk, and external sentiment. This is slow, error-prone, and leaves alpha on the table. This occurs as the alternatives trading market becomes increasingly common.
 
 **Opportunity:**  
 Enable faster, smarter decision-making by integrating lifecycle prediction, price-based signals, and news-driven sentiment indicators into a **single, real-time dashboard**.
@@ -50,7 +64,7 @@ Enable faster, smarter decision-making by integrating lifecycle prediction, pric
 ---
 
 # Use Cases
-- Identify cheap/expensive semiconductor parts relative to mean-reversion bands.
+- Identify cheap/expensive refined products relative to mean-reversion bands.
 - Predict lifecycle risk to avoid buying at peak obsolescence risk.
 - Trade lead-lag momentum between correlated commodities.
 
@@ -65,7 +79,7 @@ Enable faster, smarter decision-making by integrating lifecycle prediction, pric
 **Competitors:**  
 - Bloomberg Terminal (general but expensive, not lifecycle-tuned).
 - Custom in-house analytics (slow to build, not modular).
-- No direct mass-market competitor in semiconductors + alternative commodities yet.
+- No direct mass-market competitor in alternative commodities whatsoever.
 
 ---
 
@@ -149,6 +163,7 @@ Enable faster, smarter decision-making by integrating lifecycle prediction, pric
 - Achieve >80% model performance by May 15.
 - Produce actionable trade signals on >20 parts by June 1.
 - Have 10+ external users test and provide feedback by June 5.
+- Have at least one corporate partner with a trading house/have a lead on white labeling the software to generate MRR.
 
 ---
 
@@ -156,7 +171,6 @@ Enable faster, smarter decision-making by integrating lifecycle prediction, pric
 
 | Date | Milestone |
 |:---|:---|
-| April 28 | Complete PRD and architecture alignment |
 | May 5 | Alpha internal testing for mean reversion and lifecycle prediction |
 | May 15 | Beta release with lead-lag momentum module |
 | May 30 | Soft public beta to select external users |
@@ -165,7 +179,7 @@ Enable faster, smarter decision-making by integrating lifecycle prediction, pric
 ---
 
 # Design Considerations
-- Simple, clean UI (minimalist dark mode dashboard).
+- Simple, clean UI (minimalist dark mode dashboard), made with dash/plotly
 - Fast responsiveness even on commodity-grade laptops.
 - Tooltips and signal explanations on hover.
 
